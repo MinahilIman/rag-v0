@@ -39,9 +39,7 @@ Global Korea Scholarship:
 ## Known limits
 - Chunk text does not include the file name, so a question that does not name the scholarship can retrieve chunks from the wrong one.
 - Answers come from guidelines that can change. Always check the official site before applying.
--
--
--
+
 ## Evaluation (Assignment 6)
 
 20 golden questions, 4 of each type. The 4 must-refuse questions have no
