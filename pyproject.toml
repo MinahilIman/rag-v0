@@ -2,4 +2,10 @@
 name = "rag-v0"
 version = "0.1.0"
 requires-python = ">=3.10"
-dependencies = ["google-genai>=1.0", "pydantic>=2", "pypdf>=4", "python-dotenv>=1"]
+dependencies = [
+    "google-genai>=1.0",
+    "pydantic>=2",
+    "pypdf>=4",
+    "python-dotenv>=1",
+    "rank-bm25>=0.2.2",
+]

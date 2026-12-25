@@ -1,0 +1,281 @@
+[
+  {
+    "type": "direct",
+    "question": "What is the deadline for submitting a Stipendium Hungaricum PhD application for 2027/28?",
+    "answer": "15 January 2027, 2 p.m. CET",
+    "sources": [
+      {
+        "file": "PhD_Call_for_Applications_2027_28-hungary.pdf",
+        "quote": "The deadline for submitting the complete application: 15 January 2027",
+        "chunk_ids": [
+          "PhD_Call_for_Applications_2027_28-hungary.pdf#67"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "direct",
+    "question": "What is the age limit for the GKS graduate scholarship?",
+    "answer": "Under 40 (born after September 1, 1986)",
+    "sources": [
+      {
+        "file": "2026-GKS-G-Application-Guidelines-English.pdf",
+        "quote": "Must be under 40 years of age (born after September 1, 1986)",
+        "chunk_ids": [
+          "2026-GKS-G-Application-Guidelines-English.pdf#29"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "direct",
+    "question": "What is the monthly stipend for a master's student under Stipendium Hungaricum?",
+    "answer": "HUF 43,700",
+    "sources": [
+      {
+        "file": "masters-call-2027-2028-hungary.pdf",
+        "quote": "monthly amount of HUF 43,700",
+        "chunk_ids": [
+          "masters-call-2027-2028-hungary.pdf#21"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "direct",
+    "question": "What is the age limit for the GKS undergraduate scholarship?",
+    "answer": "Under 25 (born after March 1, 2002)",
+    "sources": [
+      {
+        "file": "2027-undergraduate-guidelines-GKS.pdf",
+        "quote": "Must be under 25 years of age (born after March 1, 2002)",
+        "chunk_ids": [
+          "2027-undergraduate-guidelines-GKS.pdf#19"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "paraphrase",
+    "question": "In Hungary, how much money do I get for rent if there is no hostel room for me on the master's scholarship?",
+    "answer": "HUF 40,000 per month",
+    "sources": [
+      {
+        "file": "masters-call-2027-2028-hungary.pdf",
+        "quote": "a contribution of HUF 40,000/month",
+        "chunk_ids": [
+          "masters-call-2027-2028-hungary.pdf#21"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "paraphrase",
+    "question": "Will the Japanese government pay for my flight if I go through the embassy as a MEXT research student?",
+    "answer": "Yes, MEXT provides an airline ticket to grantees arriving in the specified period",
+    "sources": [
+      {
+        "file": "research-student-embassy-route-mext.pdf",
+        "quote": "provides an airline ticket to grantees who will arrive in Japan",
+        "chunk_ids": [
+          "research-student-embassy-route-mext.pdf#26",
+          "research-student-embassy-route-mext.pdf#27"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "paraphrase",
+    "question": "My marks are below 80 percent. Can I still try for the Korean graduate scholarship?",
+    "answer": "Yes, if ranked in the top 20% of the class",
+    "sources": [
+      {
+        "file": "2026-GKS-G-Application-Guidelines-English.pdf",
+        "quote": "80% or above on a 100-point scale or be ranked in the top 20%",
+        "chunk_ids": [
+          "2026-GKS-G-Application-Guidelines-English.pdf#28"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "paraphrase",
+    "question": "How long should the study proposal be for a Hungarian doctorate application?",
+    "answer": "At least 2 pages",
+    "sources": [
+      {
+        "file": "PhD_Call_for_Applications_2027_28-hungary.pdf",
+        "quote": "Research Plan - minimum 2 pages",
+        "chunk_ids": [
+          "PhD_Call_for_Applications_2027_28-hungary.pdf#54"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "exact_term",
+    "question": "Under Act CXXII of 2019, what extra medical insurance amount do Stipendium Hungaricum master's scholars get?",
+    "answer": "Supplementary insurance up to HUF 65,000 a year",
+    "sources": [
+      {
+        "file": "masters-call-2027-2028-hungary.pdf",
+        "quote": "up to HUF 65,000",
+        "chunk_ids": [
+          "masters-call-2027-2028-hungary.pdf#22"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "exact_term",
+    "question": "What is the minimum GPA for MEXT's Exceptionally high-achieving program?",
+    "answer": "2.50",
+    "sources": [
+      {
+        "file": "university-recommendation-special-mext.pdf",
+        "quote": "2.50 or higher for the \"Exceptionally high-achieving program\"",
+        "chunk_ids": [
+          "university-recommendation-special-mext.pdf#2",
+          "university-recommendation-special-mext.pdf#42"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "exact_term",
+    "question": "Which TOPIK exams (by number) are accepted for the GKS graduate application?",
+    "answer": "93rd to 105th TOPIK and 1st to 12th TOPIK IBT",
+    "sources": [
+      {
+        "file": "2026-GKS-G-Application-Guidelines-English.pdf",
+        "quote": "TOPIK results from the 93rd to the 105th exams",
+        "chunk_ids": [
+          "2026-GKS-G-Application-Guidelines-English.pdf#30"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "exact_term",
+    "question": "What is the latest date of birth rule for MEXT embassy route research students: born on or after which date?",
+    "answer": "2 April 1992",
+    "sources": [
+      {
+        "file": "research-student-embassy-route-mext.pdf",
+        "quote": "born on or after April 2, 1992",
+        "chunk_ids": [
+          "research-student-embassy-route-mext.pdf#4"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "multi_part",
+    "question": "For MEXT embassy route, what is the monthly allowance for a doctoral student, and what is the age rule?",
+    "answer": "145,000 yen; born on or after April 2, 1992",
+    "sources": [
+      {
+        "file": "research-student-embassy-route-mext.pdf",
+        "quote": "doctoral courses: 145,000 yen per month",
+        "chunk_ids": [
+          "research-student-embassy-route-mext.pdf#26"
+        ]
+      },
+      {
+        "file": "research-student-embassy-route-mext.pdf",
+        "quote": "born on or after April 2, 1992",
+        "chunk_ids": [
+          "research-student-embassy-route-mext.pdf#4"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "multi_part",
+    "question": "For the GKS graduate scholarship, what is the age limit and how much is the yearly allowance in a degree program?",
+    "answer": "Under 40; 16,560,000 KRW per year",
+    "sources": [
+      {
+        "file": "2026-GKS-G-Application-Guidelines-English.pdf",
+        "quote": "Must be under 40 years of age (born after September 1, 1986)",
+        "chunk_ids": [
+          "2026-GKS-G-Application-Guidelines-English.pdf#29"
+        ]
+      },
+      {
+        "file": "2026-GKS-G-Application-Guidelines-English.pdf",
+        "quote": "Degree Program: 16,560,000 KRW per year",
+        "chunk_ids": [
+          "2026-GKS-G-Application-Guidelines-English.pdf#92"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "multi_part",
+    "question": "For Stipendium Hungaricum PhD, what is the first-phase monthly stipend and the application deadline?",
+    "answer": "HUF 140,000; 15 January 2027",
+    "sources": [
+      {
+        "file": "PhD_Call_for_Applications_2027_28-hungary.pdf",
+        "quote": "the monthly amount of scholarship is HUF 140,000",
+        "chunk_ids": [
+          "PhD_Call_for_Applications_2027_28-hungary.pdf#20"
+        ]
+      },
+      {
+        "file": "PhD_Call_for_Applications_2027_28-hungary.pdf",
+        "quote": "The deadline for submitting the complete application: 15 January 2027",
+        "chunk_ids": [
+          "PhD_Call_for_Applications_2027_28-hungary.pdf#67"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "multi_part",
+    "question": "Compare the monthly stipend of a Hungarian master's scholar with the allowance in the MEXT university recommendation undergraduate guideline.",
+    "answer": "HUF 43,700; 117,000 yen",
+    "sources": [
+      {
+        "file": "masters-call-2027-2028-hungary.pdf",
+        "quote": "monthly amount of HUF 43,700",
+        "chunk_ids": [
+          "masters-call-2027-2028-hungary.pdf#21"
+        ]
+      },
+      {
+        "file": "university-recommendation-mext.pdf",
+        "quote": "117,000 yen per month will be paid",
+        "chunk_ids": [
+          "university-recommendation-mext.pdf#20",
+          "university-recommendation-mext.pdf#21"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "must_refuse",
+    "question": "What is the application deadline for the Chevening scholarship?",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "type": "must_refuse",
+    "question": "How much does the DAAD scholarship pay per month in Germany?",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "type": "must_refuse",
+    "question": "What is the acceptance rate of Stipendium Hungaricum applicants from Pakistan?",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "type": "must_refuse",
+    "question": "Which university in Korea is the best for computer science?",
+    "answer": "I don't know",
+    "sources": []
+  }
+]

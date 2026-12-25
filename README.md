@@ -39,3 +39,36 @@ Global Korea Scholarship:
 ## Known limits
 - Chunk text does not include the file name, so a question that does not name the scholarship can retrieve chunks from the wrong one.
 - Answers come from guidelines that can change. Always check the official site before applying.
+-
+-
+-
+## Evaluation (Assignment 6)
+
+20 golden questions, 4 of each type. The 4 must-refuse questions have no
+source, so recall@5 is measured on the other 16.
+
+Change from v0 to v1: added BM25 keyword search to vector search, merged with RRF.
+
+| Type        | v0 (vector)  | v1 (hybrid)  |
+|-------------|--------------|--------------|
+| direct      | 4/4          | 4/4          |
+| paraphrase  | 2/4          | 0/4          |
+| exact_term  | 3/4          | 4/4          |
+| multi_part  | 0/4          | 0/4          |
+| **Total**   | **9/16 = 0.56** | **8/16 = 0.50** |
+
+### What happened
+- Keyword search fixed one exact-term question (TOPIK exam numbers).
+- It lost two paraphrase questions (rent and marks below 80%). My guess is that
+  these use different words from the documents, so keyword matching added noise.
+- One of those two is partly a limit of my golden set. For "below 80%", v1 found
+  an FAQ chunk that also answers it, but I had only marked the other passage.
+  I did not change the golden set after seeing the results.
+- All multi-part questions failed in both versions. Each time, only one of the two
+  needed facts was in the top 5. A likely reason is that one search for two
+  things favours one of them.
+- With only 16 questions, a difference of one question is too small to say
+  v0 is really better.
+
+### What I would try next
+Split a multi-part question into two searches and combine the results.
